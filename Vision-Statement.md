@@ -19,3 +19,5 @@ Our product has a simple procedure for creating polls and allows everyone to see
 
 ## Additional Detail
 
+The opening and closing dates for each poll/survey question are optional.
+A question is not visible to web visitors before the opening date, and voting or modifying an existing vote is not allowed after the closing date, but the poll/survey and results can be viewed after the closing date.
