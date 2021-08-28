@@ -21,4 +21,5 @@ A question is not visible to web visitors before the opening date, and voting or
 
 ## Alternative Solution
 
-SurveyPlanet
+SurveyPlanet - It can represent the result of the poll as a pie chart. It can show previews on a desktop, tablet, mobile phone platforms.  It doesn't limit the number of surveys or questions created, or the number of responses received. Moreover, it is free.
+       
