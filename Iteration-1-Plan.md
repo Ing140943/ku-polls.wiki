@@ -1,6 +1,6 @@
 ## Goal
 
-For the first iteration, the user can create a working web application that lets the visitor can see and vote on the list polls. The visitor can see the result any time that they want. But the visitor can not see or vote on the polls before the publication date. For this iteration, we don't have an authentication yet so every visitor can create new polls and modify every poll that was published even they didn't have an account in our web application.
+For the first iteration, the user can create a working web application that lets the visitor can see and vote on the list polls. The visitor can see the result any time that they want. But the visitor can not see or vote on the polls before the publication date. For this iteration, we don't focus on authentication much so every visitor can create new polls and modify every poll that was published even they didn't have an account in our web application.
 
 ## Iteration Features
 1. User has the ability to generate and configure the polls.
