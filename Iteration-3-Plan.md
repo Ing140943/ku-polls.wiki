@@ -1,4 +1,4 @@
-# Iteration goal
+## Goal
 In the third iteration, our goal is to implement user authentication to our KU polls web application. Unauthenticated user can only view a list of polls and poll's result but can't vote for it. Authenticated user can view and submit a vote for each question. In order to acquire a fair poll's result, application should restrict each account to vote only 1 time for a particular question. If authenticated user select a question that voted already, question should display the previous answer and a new vote should overwrite previous one(only if poll is valid).
 
 ## Features
